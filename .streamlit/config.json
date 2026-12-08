@@ -1,0 +1,9 @@
+{
+  "app_name": "Forex Analysis",
+  "timezone": "+4:30",
+  "indicators": ["CPI","Core CPI","PPI","Core PPI","Retail Sales","GDP"],
+  "alert_minutes": 30,
+  "graph_mode": "3D",
+  "translate": true,
+  "private": true
+}
